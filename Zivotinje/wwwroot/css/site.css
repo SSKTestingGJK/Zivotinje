@@ -18,7 +18,10 @@ html {
 }
 
 body {
-  margin-bottom: 60px;
+    margin-bottom: 60px;
+    background-image: url("https://tse4.mm.bing.net/th/id/OIP.6ZJ0Kf-n_xOruo4yNagRwAHaE8?rs=1&pid=ImgDetMain&o=7&rm=3");
+    background-repeat: no-repeat;
+    background-size: cover;
 }
 
 .form-floating > .form-control-plaintext::placeholder, .form-floating > .form-control::placeholder {
@@ -28,4 +31,33 @@ body {
 
 .form-floating > .form-control-plaintext:focus::placeholder, .form-floating > .form-control:focus::placeholder {
   text-align: start;
+}
+
+.footerbackground {
+    background-color: black;
+    color: #f1fc8d;
+    text-decoration: none;
+    text-align: center;
+    padding-top: 30px;
+    padding-bottom: 30px;
+    font-size: 5px;
+}
+
+.headertext1{
+    color: #eae748;
+    text-align:center;
+    text-shadow: 10px black;
+}
+
+.link1 {
+    display: inline;
+    background-color: #eae748;
+    text-align:center;
+    padding: 15px 75px 15px 75px;
+}
+
+.navbar1{
+    list-style-type: none;
+    display: flex;
+    justify-content: center;
 }
